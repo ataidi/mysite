@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Marketing Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO FULL SCREEN BACKGROUND (TEXT AT BOTTOM) */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* push text to bottom */
+    align-items: center;
+    text-align: center;
+    padding-bottom: 50px; /* space from bottom */
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* PRODUCTS IN ONE LINE */
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    background: #ff7e5f;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Market</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <h2>Best Products in One Place</h2>
+    <p>Food, Fashion, and Cars — All in One Market</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section id="products">
+    <h2>Our Products</h2>
+    <div class="products-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+            <h3>Burger</h3>
+            <p>Delicious and fresh burger</p>
+            <button onclick="buyNow('Burger')">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+            <h3>Clothes</h3>
+            <p>Stylish outfits</p>
+            <button onclick="buyNow('Clothes')">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+            <h3>Car</h3>
+            <p>Luxury car</p>
+            <button onclick="buyNow('Car')">Buy</button>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide the best products for your daily life. Our goal is to bring quality items from food, fashion, and cars all under one roof.</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@mymarket.com | Phone: +123-456-7890</p>
+    <p>Address: 123 Market Street, City, Country</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My Marketing Website</p>
+</footer>
+
+<script>
+function buyNow(product) {
+    alert("You selected: " + product);
+}
+
+function scrollToProducts() {
+    document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
